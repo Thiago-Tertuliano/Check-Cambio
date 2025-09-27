@@ -10,7 +10,7 @@ Um conversor de moedas em Python que utiliza dados em tempo real da API exchange
 - ✅ Tratamento de erros robusto
 - ✅ Histórico de conversões
 
-## 🚀 Moedas Suportadas
+## 🚀 Moedas Suportadas (Principais)
 
 1. **BRL** - Real Brasileiro
 2. **USD** - Dólar Americano
